@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en" style="width: 1280px; height: 1037px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Shakthi Sena — Sign Up (Step 3: Sign-up Method)</title>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef6fc',
+              100: '#d9ecf8',
+              500: '#3279c4',
+              600: '#2563a6',
+              700: '#1d4f88',
+            },
+            midnight: '#071526',
+            navycard: '#0c1f36',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<style data-purpose="scrollbar-and-helpers">
+    /* Subtle custom focus ring */
+    .input-focus {
+      transition: all 0.15s ease-in-out;
+    }
+    .input-focus:focus {
+      outline: none;
+      border-color: #3279c4;
+      box-shadow: 0 0 0 3px rgba(50, 121, 196, 0.15);
+    }
+  </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" data-snapdom="injected-import"></head>
+<body class="bg-white text-slate-800 antialiased min-h-screen flex flex-col">
+<!-- BEGIN: TopHeader -->
+<header class="w-full border-b border-slate-200 bg-white sticky top-0 z-30 px-6 lg:px-12 py-3.5 flex items-center justify-between">
+<!-- Brand Title & Hindi Badge -->
+<div class="flex items-center space-x-2.5">
+<span class="text-xl font-bold tracking-tight text-slate-900">Shakthi Sena</span>
+
+</div>
+<!-- Navigation Action -->
+<a class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors inline-flex items-center gap-1" href="#">
+<span aria-hidden="true" class="">←</span> Back to Home
+    </a>
+</header>
+<!-- END: TopHeader -->
+<!-- BEGIN: MainContentArea -->
+<main class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-0">
+<!-- LEFT COLUMN: Sign-Up Form Workspace -->
+<section class="lg:col-span-6 xl:col-span-7 px-6 sm:px-10 lg:px-16 xl:px-24 py-8 overflow-y-auto flex flex-col justify-between">
+<div class="max-w-xl w-full mx-auto">
+<!-- Auth Switcher Tab (Log In / Sign Up) -->
+<div class="flex justify-center mb-8">
+<div class="inline-flex p-1 bg-slate-100 rounded-lg border border-slate-200/80 w-full max-w-xs shadow-inner">
+<a class="w-1/2 py-2 text-center text-sm font-medium text-slate-600 hover:text-slate-900 rounded-md transition-all" href="#">
+              Log In
+            </a>
+<span class="w-1/2 py-2 text-center text-sm font-semibold text-white bg-slate-800 rounded-md shadow-sm">
+              Sign Up
+            </span>
+</div>
+</div>
+<!-- Stepper Progress Tracker -->
+<nav aria-label="Sign-up Progress" class="mb-8">
+<ol class="flex items-center justify-between relative">
+<!-- Step 1 (Completed) -->
+<li class="flex flex-col items-center flex-1 text-center relative">
+<div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-semibold shadow-sm z-10">
+<svg class="w-4 h-4 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<span class="mt-2 text-xs font-medium text-slate-600">Account type</span>
+<div class="absolute left-1/2 top-4 w-full h-0.5 bg-emerald-500 -z-0"></div>
+</li>
+<!-- Step 2 (Completed) -->
+<li class="flex flex-col items-center flex-1 text-center relative">
+<div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-semibold shadow-sm z-10">
+<svg class="w-4 h-4 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<span class="mt-2 text-xs font-medium text-slate-600">Join org</span>
+<div class="absolute left-1/2 top-4 w-full h-0.5 bg-slate-200 -z-0"></div>
+</li>
+<!-- Step 3 (Active) -->
+<li class="flex flex-col items-center flex-1 text-center relative">
+<div class="w-8 h-8 rounded-full bg-[#3279c4] text-white flex items-center justify-center text-sm font-bold ring-4 ring-blue-100 z-10 shadow-sm">
+                3
+              </div>
+<span class="mt-2 text-xs font-semibold text-[#3279c4]">Sign-up method</span>
+<div class="absolute left-1/2 top-4 w-full h-0.5 bg-slate-200 -z-0"></div>
+</li>
+<!-- Step 4 (Inactive) -->
+<li class="flex flex-col items-center flex-1 text-center relative">
+<div class="w-8 h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 flex items-center justify-center text-xs font-medium z-10">
+                4
+              </div>
+<span class="mt-2 text-xs font-normal text-slate-400">About you</span>
+<div class="absolute left-1/2 top-4 w-full h-0.5 bg-slate-200 -z-0"></div>
+</li>
+<!-- Step 5 (Inactive) -->
+<li class="flex flex-col items-center flex-1 text-center relative">
+<div class="w-8 h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 flex items-center justify-center text-xs font-medium z-10">
+                5
+              </div>
+<span class="mt-2 text-xs font-normal text-slate-400">Review</span>
+</li>
+</ol>
+</nav>
+<!-- Header Titles -->
+<div class="mb-6">
+<h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Sign-up method</h1>
+<p class="text-sm text-slate-500 mt-1.5 leading-relaxed">
+            Use an email that matches <span class="font-medium text-slate-800">Cobalt Ridge Security</span>'s domain, or continue with a linked account below.
+          </p>
+</div>
+<!-- Form Elements -->
+<form class="space-y-4" onsubmit="event.preventDefault()">
+<!-- Full Name -->
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5" for="full-name">
+              Full Name
+            </label>
+<input class="w-full rounded-lg border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 input-focus bg-slate-50/50" id="full-name" name="fullName" required="" type="text" value="Jordan Alvarez">
+</div>
+<!-- Work Email -->
+<div>
+<div class="flex justify-between items-center mb-1.5">
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider" for="work-email">
+                Work Email
+              </label>
+<span class="text-xs text-emerald-700 bg-emerald-50 font-medium px-2 py-0.5 rounded flex items-center gap-1 border border-emerald-200">
+<svg class="w-3 h-3 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path>
+</svg>
+                Domain Verified
+              </span>
+</div>
+<input class="w-full rounded-lg border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 input-focus bg-slate-50/50" id="work-email" name="workEmail" required="" type="email" value="jordan@cobaltridge.io">
+</div>
+<!-- Password Field with Show/Hide -->
+<div>
+<div class="flex justify-between items-center mb-1.5">
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider" for="password-field">
+                Password
+              </label>
+<button class="text-xs font-semibold text-[#3279c4] hover:underline focus:outline-none" id="toggle-password-btn" type="button">
+                Show
+              </button>
+</div>
+<div class="relative">
+<input class="w-full rounded-lg border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 input-focus tracking-widest font-mono" id="password-field" required="" type="password" value="SecureP@ssw0rd10">
+</div>
+<!-- Password Strength Bar (3 of 4 completed) -->
+<div aria-label="Password Strength Bar" class="grid grid-cols-4 gap-1.5 mt-2.5">
+<div class="h-1.5 rounded-full bg-emerald-500"></div>
+<div class="h-1.5 rounded-full bg-emerald-500"></div>
+<div class="h-1.5 rounded-full bg-emerald-500"></div>
+<div class="h-1.5 rounded-full bg-slate-200"></div>
+</div>
+<!-- Validation Checklist -->
+<ul class="mt-3 space-y-1.5 text-xs text-slate-600">
+<li class="flex items-center gap-2 text-emerald-700 font-medium">
+<svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path>
+</svg>
+                At least 10 characters
+              </li>
+<li class="flex items-center gap-2 text-emerald-700 font-medium">
+<svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path>
+</svg>
+                One uppercase letter
+              </li>
+<li class="flex items-center gap-2 text-emerald-700 font-medium">
+<svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path>
+</svg>
+                One number
+              </li>
+<li class="flex items-center gap-2 text-slate-500 font-normal">
+<span class="w-4 h-4 rounded-full border border-slate-400 inline-block flex-shrink-0"></span>
+                One special character
+              </li>
+</ul>
+</div>
+<!-- Confirm Password Field -->
+<div class="pt-1">
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5" for="confirm-password">
+              Confirm Password
+            </label>
+<input class="w-full rounded-lg border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 input-focus tracking-widest font-mono" id="confirm-password" required="" type="password" value="SecureP@ssw0rd10">
+</div>
+<!-- Social Separator -->
+<div class="relative py-3">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-slate-200"></div>
+</div>
+<div class="relative flex justify-center text-xs uppercase tracking-wider font-semibold">
+<span class="bg-white px-3 text-slate-400">Or continue with</span>
+</div>
+</div>
+<!-- Social Provider Buttons -->
+<div class="grid grid-cols-3 gap-2 sm:gap-3">
+<!-- Google -->
+<button class="inline-flex items-center justify-center gap-2 py-2 px-3 border border-slate-300 rounded-lg text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-slate-300" type="button">
+<svg class="w-4 h-4" viewBox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
+</svg>
+<span class="">Google</span>
+</button>
+<!-- Facebook -->
+<button class="inline-flex items-center justify-center gap-2 py-2 px-3 border border-slate-300 rounded-lg text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-slate-300" type="button">
+<svg class="w-4 h-4 text-[#1877F2]" fill="currentColor" viewBox="0 0 24 24">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+</svg>
+<span class="">Facebook</span>
+</button>
+<!-- GitHub -->
+<button class="inline-flex items-center justify-center gap-2 py-2 px-3 border border-slate-300 rounded-lg text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-slate-300" type="button">
+<svg class="w-4 h-4 text-slate-900" fill="currentColor" viewBox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+</svg>
+<span class="">GitHub</span>
+</button>
+</div>
+<!-- Bottom Actions (Back & Continue) -->
+<div class="grid grid-cols-2 gap-4 pt-4">
+<button class="w-full py-2.5 px-4 rounded-lg border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 font-medium text-sm transition shadow-sm text-center" type="button">
+              Back
+            </button>
+<button class="w-full py-2.5 px-4 rounded-lg bg-[#3279c4] hover:bg-[#2563a6] text-white font-semibold text-sm transition shadow-sm hover:shadow text-center flex items-center justify-center gap-1.5" type="submit">
+              Continue
+            </button>
+</div>
+</form>
+</div>
+</section>
+<!-- RIGHT COLUMN: Citizen Cyber Command Showcase Panel -->
+<section class="hidden lg:flex lg:col-span-6 xl:col-span-5 text-white px-8 xl:px-12 py-12 flex-col justify-between border-l border-slate-800 relative overflow-hidden bg-[#0a0f1d]">
+<!-- Abstract 3D Background Artwork with Scrim -->
+<div class="absolute inset-0 z-0"><img src="https://lh3.googleusercontent.com/aida/AEtjO1UReNo7dKEkb4xTZXIJKR87YhcJdBQ--Q2Ztehf21UfR4u0f1MVfCMIBHuFqQySghFbDRt7svBU1CxjZ9o2Mb116LleNiGOvzF0gMxVuA4nVXUIWHsy3svm3AHZ5SBj14M8azyYAi_eACL5XhSKvqW3ean-jQoxDP6QtXk-QJ9Lg3e4slHrstDdySa6zCgHR3rOi_NY_3H5Lz_41M_E7fsU7D9-PzuHzZy8q-jLS1G9xrdIfWE7v-flBaM" alt="Vibrant 3D abstract visual art" class="w-full h-full object-cover object-center"><div class="absolute inset-0 bg-slate-900/20 backdrop-blur-[1px]"></div><div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-900/20"></div></div>
+
+<!-- Top Title, Narrative & Feature Cards Container -->
+<div class="relative z-10"><h2 class="text-3xl font-bold tracking-tight text-white mb-3">
+    Active Scenario Labs &amp; Peer Forum
+  </h2>
+  <p class="text-slate-300 text-sm leading-relaxed max-w-md">
+    No passive video lectures. Dive straight into practical simulations, Q&amp;A threads, and real-world investigations.
+  </p>
+
+  <!-- Feature Cards Container -->
+  <div class="mt-8 space-y-4 max-w-md">
+    <!-- Card 1: Zero-Video Scenario Modules -->
+    <article class="p-4 rounded-xl bg-navycard/80 backdrop-blur-sm border border-slate-700/60 transition-all hover:border-slate-600 shadow-sm">
+      <div class="flex items-start space-x-3.5">
+        <div class="p-2 rounded-lg bg-blue-950/70 text-blue-400 flex-shrink-0 border border-blue-800/40">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-white">Zero-Video Scenario Modules</h3>
+          <p class="mt-1 text-xs text-slate-400 leading-relaxed">
+            Interactive, decision-driven simulations that teach you how to analyze fake invoices, malicious headers, and social engineering in minutes.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2: StackOverflow-Style Knowledge Exchange -->
+    <article class="p-4 rounded-xl bg-navycard/80 backdrop-blur-sm border border-slate-700/60 flex items-start space-x-3.5 transition-all hover:border-slate-600 shadow-sm">
+      <div class="p-2 rounded-lg bg-blue-950/70 text-blue-400 flex-shrink-0 border border-blue-800/40">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+        </svg>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white">StackOverflow-Style Knowledge Exchange</h3>
+        <p class="mt-1 text-xs text-slate-400 leading-relaxed">
+          Post security questions, get verified community answers, upvote solutions, and earn XP for helping peers.
+        </p>
+      </div>
+    </article>
+
+    <!-- Card 3: Moderated ScamWatch Communities -->
+    <article class="p-4 rounded-xl bg-navycard/80 backdrop-blur-sm border border-slate-700/60 flex items-start space-x-3.5 transition-all hover:border-slate-600 shadow-sm">
+      <div class="p-2 rounded-lg bg-blue-950/70 text-blue-400 flex-shrink-0 border border-blue-800/40">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+        </svg>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white">Moderated ScamWatch Communities</h3>
+        <p class="mt-1 text-xs text-slate-400 leading-relaxed">
+          Follow specialized security channels, report trending scams, and collaborate with verified defense analysts.
+        </p>
+      </div>
+    </article>
+  </div></div>
+
+<!-- Trust & Certification Badge -->
+<footer class="pt-8 border-t border-slate-800/80 flex items-center gap-2 text-xs text-slate-400 relative z-10">
+  <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+  </svg>
+  <span class="">Zero-Video Hands-On Labs · Peer-Moderated Communities</span>
+</footer>
+</section>
+</main>
+<!-- END: MainContentArea -->
+<!-- BEGIN: SiteFooter -->
+<footer class="border-t border-slate-200 bg-white py-3 px-6 text-center text-xs text-slate-500">
+<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+<span class="">© Shakthi Sena</span>
+<a class="hover:text-slate-800 transition-colors" href="#">Privacy</a>
+<a class="hover:text-slate-800 transition-colors" href="#">Terms</a>
+<a class="hover:text-slate-800 transition-colors" href="#">Support</a>
+</div>
+</footer>
+<!-- END: SiteFooter -->
+<!-- BEGIN: InteractionsScript -->
+<script data-purpose="toggle-password">
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggleBtn = document.getElementById('toggle-password-btn');
+      const passwordInput = document.getElementById('password-field');
+
+      if (toggleBtn && passwordInput) {
+        toggleBtn.addEventListener('click', () => {
+          const isPassword = passwordInput.getAttribute('type') === 'password';
+          passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+          toggleBtn.textContent = isPassword ? 'Hide' : 'Show';
+        });
+      }
+    });
+  </script>
+<!-- END: InteractionsScript -->
+
+
+
+
+
+
+
+
+
+
+</body></html>

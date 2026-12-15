@@ -1,0 +1,10 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Generated build output and dependencies
+target/
+build/
+dist/
+node_modules/

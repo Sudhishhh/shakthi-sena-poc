@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Shakthi Sena — Sign Up (Step 5: Review &amp; Create)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef6fc',
+              100: '#e0edf8',
+              500: '#3279c4',
+              600: '#2563a6',
+              700: '#1d4f85',
+              dark: '#071626',
+              card: 'rgba(255, 255, 255, 0.05)',
+              cardBorder: 'rgba(255, 255, 255, 0.1)',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" data-snapdom="injected-import"></head>
+<body class="bg-white text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+<!-- BEGIN: TopHeader -->
+<header class="w-full border-b border-slate-100 bg-white sticky top-0 z-30">
+<div class="max-w-[1540px] mx-auto px-6 sm:px-10 h-16 flex items-center justify-between">
+<!-- Logo Branding (Text-only with Hindi tag) -->
+<div class="flex items-center gap-2.5">
+<span class="text-xl font-bold tracking-tight text-slate-900">Shakthi Sena</span>
+
+</div>
+<!-- Navigation link back to home -->
+<a class="inline-flex items-center text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors" href="#">
+<span class="mr-1.5">←</span> Back to Home
+      </a>
+</div>
+</header>
+<!-- END: TopHeader -->
+<!-- BEGIN: MainContent -->
+<main class="flex-1 flex flex-col lg:flex-row w-full max-w-[1540px] mx-auto min-h-[calc(100vh-8rem)]">
+<!-- BEGIN: LeftFormColumn -->
+<section class="w-full lg:w-[52%] px-6 sm:px-12 lg:px-16 py-8 sm:py-10 flex flex-col justify-center">
+<div class="max-w-xl mx-auto w-full">
+<!-- Auth Toggle Switcher -->
+<div class="inline-flex p-1 bg-slate-100 rounded-lg w-full max-w-xs mb-8 text-sm font-medium" role="tablist">
+<a class="flex-1 py-2 text-center text-slate-600 rounded-md hover:text-slate-900 transition" href="#" role="tab">
+            Log In
+          </a>
+<button aria-selected="true" class="flex-1 py-2 text-center text-white bg-[#3279c4] rounded-md shadow-sm font-medium" role="tab">
+            Sign Up
+          </button>
+</div>
+<!-- Stepper Navigation -->
+<div aria-label="Registration Progress" class="mb-8">
+<div class="flex items-center justify-between relative max-w-md">
+<!-- Step 1 (Completed) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-bold shadow-sm">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="text-[11px] font-medium text-slate-500 mt-1.5">Account type</span>
+</div>
+<div class="flex-1 h-[2px] bg-emerald-500 mx-1 mb-5"></div>
+<!-- Step 2 (Completed) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-bold shadow-sm">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="text-[11px] font-medium text-slate-500 mt-1.5">Join org</span>
+</div>
+<div class="flex-1 h-[2px] bg-emerald-500 mx-1 mb-5"></div>
+<!-- Step 3 (Completed) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-bold shadow-sm">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="text-[11px] font-medium text-slate-500 mt-1.5">Sign-up method</span>
+</div>
+<div class="flex-1 h-[2px] bg-emerald-500 mx-1 mb-5"></div>
+<!-- Step 4 (Completed) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-bold shadow-sm">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="text-[11px] font-medium text-slate-500 mt-1.5">About you</span>
+</div>
+<div class="flex-1 h-[2px] bg-[#3279c4] mx-1 mb-5"></div>
+<!-- Step 5 (Active) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-[#3279c4] text-white ring-4 ring-blue-100 flex items-center justify-center text-xs font-bold shadow-sm">
+                5
+              </div>
+<span class="text-[11px] font-semibold text-slate-900 mt-1.5">Review</span>
+</div>
+</div>
+</div>
+<!-- Section Title & Subheading -->
+<div class="mb-6">
+<h1 class="text-3xl font-bold tracking-tight text-slate-900">Review &amp; create</h1>
+<p class="text-sm text-slate-500 mt-1.5">Almost done — check your details below.</p>
+</div>
+<!-- Summary Card -->
+<div class="bg-slate-50/80 border border-slate-200 rounded-xl p-5 mb-6 space-y-3.5" data-purpose="review-summary-box">
+<div class="flex items-center justify-between text-sm">
+<span class="text-slate-500 font-medium">Name</span>
+<span class="text-slate-900 font-semibold">Jordan Alvarez</span>
+</div>
+<div class="border-t border-slate-200/60 pt-3 flex items-center justify-between text-sm">
+<span class="text-slate-500 font-medium">Email</span>
+<span class="text-slate-900 font-medium font-mono text-xs sm:text-sm">jordan@cobaltridge.io</span>
+</div>
+<div class="border-t border-slate-200/60 pt-3 flex items-center justify-between text-sm">
+<span class="text-slate-500 font-medium">Account type</span>
+<span class="inline-flex items-center text-slate-900 font-medium">Organization</span>
+</div>
+<div class="border-t border-slate-200/60 pt-3 flex items-start sm:items-center justify-between text-sm gap-2">
+<span class="text-slate-500 font-medium whitespace-nowrap">Organization</span>
+<span class="text-slate-900 font-medium text-right">Cobalt Ridge Security <span class="text-slate-400 font-normal text-xs">(via invite code)</span></span>
+</div>
+<div class="border-t border-slate-200/60 pt-3 flex items-center justify-between text-sm">
+<span class="text-slate-500 font-medium">About You</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+<svg class="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+              8 of 8 answered
+            </span>
+</div>
+</div>
+<!-- Consent Checkboxes Form -->
+<form class="space-y-4" onsubmit="event.preventDefault();">
+<div class="flex items-start">
+<input checked="" class="h-4 w-4 mt-0.5 rounded border-slate-300 text-[#3279c4] focus:ring-[#3279c4] cursor-pointer" id="terms" type="checkbox">
+<label class="ml-2.5 text-xs sm:text-sm text-slate-600 select-none cursor-pointer" for="terms">
+              I agree to the <a class="text-[#3279c4] hover:underline font-medium" href="#">Terms of Service</a> and <a class="text-[#3279c4] hover:underline font-medium" href="#">Privacy Policy</a>.
+            </label>
+</div>
+<div class="flex items-start">
+<input class="h-4 w-4 mt-0.5 rounded border-slate-300 text-[#3279c4] focus:ring-[#3279c4] cursor-pointer" id="updates" type="checkbox">
+<label class="ml-2.5 text-xs sm:text-sm text-slate-600 select-none cursor-pointer" for="updates">
+              Send me product updates and security advisories <span class="text-slate-400 font-normal">(optional)</span>.
+            </label>
+</div>
+<!-- Action Buttons -->
+<div class="pt-4 flex items-center gap-4">
+<button class="w-1/3 py-2.5 px-4 rounded-lg border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-slate-900 transition-colors shadow-sm" type="button">
+              Back
+            </button>
+<button class="w-2/3 py-2.5 px-4 rounded-lg bg-[#3279c4] hover:bg-[#2563a6] text-sm font-semibold text-white transition-colors shadow-sm focus:ring-2 focus:ring-offset-2 focus:ring-[#3279c4]" type="submit">
+              Create Account
+            </button>
+</div>
+</form>
+</div>
+</section>
+<!-- END: LeftFormColumn -->
+<!-- BEGIN: RightShowcaseColumn -->
+<aside class="w-full lg:w-[48%] text-white px-8 sm:px-12 lg:px-14 py-12 flex flex-col justify-between relative overflow-hidden bg-[#0a0f1d]" data-purpose="brand-showcase-panel"><!-- Background Visual Image & Overlays -->
+<div class="absolute inset-0 pointer-events-none z-0"><img src="https://lh3.googleusercontent.com/aida/AEtjO1UReNo7dKEkb4xTZXIJKR87YhcJdBQ--Q2Ztehf21UfR4u0f1MVfCMIBHuFqQySghFbDRt7svBU1CxjZ9o2Mb116LleNiGOvzF0gMxVuA4nVXUIWHsy3svm3AHZ5SBj14M8azyYAi_eACL5XhSKvqW3ean-jQoxDP6QtXk-QJ9Lg3e4slHrstDdySa6zCgHR3rOi_NY_3H5Lz_41M_E7fsU7D9-PzuHzZy8q-jLS1G9xrdIfWE7v-flBaM" alt="Luminous Cyber Defense Visual" class="w-full h-full object-cover opacity-80"><div class="absolute inset-0 bg-gradient-to-b from-[#0a0f1d]/40 via-transparent to-[#0a0f1d]/70 backdrop-blur-[2px]"></div></div>
+<!-- Ambient Glows -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-80 h-80 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Top Showcase Header -->
+<div class="relative z-10 max-w-lg pt-4 sm:pt-6">
+  <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-3">
+    Scenario-Based Cyber Defense &amp; Community
+  </h2>
+  <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+    Join thousands of learners, defense students, and everyday citizens building hands-on cybersecurity readiness and sharing threat intelligence across India.
+  </p>
+  <!-- Feature Badges/Cards -->
+  <div class="mt-8 space-y-4">
+    <!-- Feature Card 1 -->
+    <div class="p-4 rounded-xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-sm flex items-start gap-4">
+      <div class="p-2.5 rounded-lg bg-blue-500/10 border border-blue-400/20 text-blue-400 shrink-0 mt-0.5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"></path>
+        </svg>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white">Interactive Learning &amp; Quizzes</h3>
+        <p class="text-xs text-slate-300 mt-1 leading-normal">
+          Scenario-based modules with zero video fluff. Master practical scam spotting and technical defense while earning XP.
+        </p>
+      </div>
+    </div>
+    <!-- Feature Card 2 -->
+    <div class="p-4 rounded-xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-sm flex items-start gap-4">
+      <div class="p-2.5 rounded-lg bg-blue-500/10 border border-blue-400/20 text-blue-400 shrink-0 mt-0.5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"></path>
+        </svg>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white">Peer-Driven Community Forum</h3>
+        <p class="text-xs text-slate-300 mt-1 leading-normal">
+          Ask real-time questions, discuss emerging CVEs, and participate in peer-moderated threat warnings.
+        </p>
+      </div>
+    </div>
+    <!-- Feature Card 3 -->
+    <div class="p-4 rounded-xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-sm flex items-start gap-4">
+      <div class="p-2.5 rounded-lg bg-blue-500/10 border border-blue-400/20 text-blue-400 shrink-0 mt-0.5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"></path>
+        </svg>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white">Scam Watch &amp; Collective Telemetry</h3>
+        <p class="text-xs text-slate-300 mt-1 leading-normal">
+          Stay ahead with verified community reports on SMS phishing, UPI frauds, and cyber alerts.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Trust note at bottom of dark panel -->
+<div class="relative z-10 pt-8 mt-6 border-t border-white/10 flex items-center gap-2.5 text-xs text-slate-400">
+  <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+  </svg>
+  <span class="">Gamified Cyber Training · Scenario Labs &amp; Peer Forum</span>
+</div></aside>
+<!-- END: RightShowcaseColumn -->
+</main>
+<!-- END: MainContent -->
+<!-- BEGIN: MainFooter -->
+<footer class="w-full border-t border-slate-100 bg-white py-4">
+<div class="max-w-[1540px] mx-auto px-6 sm:px-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 text-xs text-slate-500">
+<span class="">© Shakthi Sena</span>
+<div class="flex items-center gap-5">
+<a class="hover:text-slate-800 transition-colors" href="#">Privacy</a>
+<a class="hover:text-slate-800 transition-colors" href="#">Terms</a>
+<a class="hover:text-slate-800 transition-colors" href="#">Support</a>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+
+
+
+
+
+
+
+
+</body></html>

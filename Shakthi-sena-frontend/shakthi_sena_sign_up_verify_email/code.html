@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Shakthi Sena — Sign Up (Verify Email)</title>
+<!-- Tailwind CSS v3 CDN with forms and container-queries -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              200: '#b9ddfd',
+              500: '#3279c4',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af'
+            },
+            navy: {
+              800: '#0c1b30',
+              900: '#071526',
+              950: '#040d18'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            devanagari: ['Noto Sans Devanagari', 'Mukta', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+<!-- Custom Layout & Aesthetic Tweaks -->
+<style data-purpose="custom-utilities">
+    /* Subtle background grid pattern for left panel */
+    .subtle-grid {
+      background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between">
+<!-- BEGIN: TopHeader -->
+<header class="w-full border-b border-slate-100 bg-white/95 backdrop-blur z-20" data-purpose="page-header">
+<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+<!-- Brand Typography (No emblem, strictly typography + Hindi script) -->
+<div class="flex items-center gap-2.5">
+<a class="text-xl font-bold tracking-tight text-slate-900 hover:text-brand-500 transition-colors" href="#">
+          Shakthi Sena
+        </a>
+
+</div>
+<!-- Navigation / Exit Link -->
+<a class="inline-flex items-center text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors" href="#">
+<svg class="w-4 h-4 mr-1.5 stroke-[2] transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+        Back to Home
+      </a>
+</div>
+</header>
+<!-- END: TopHeader -->
+<!-- BEGIN: MainContentArea -->
+<main class="flex-1 flex flex-col lg:flex-row w-full max-w-[1580px] mx-auto overflow-hidden">
+<!-- LEFT PANEL: Verification Flow Card -->
+<section class="w-full lg:w-1/2 flex flex-col items-center justify-center p-6 sm:p-12 lg:p-16 subtle-grid relative" data-purpose="verification-form-container">
+<div class="w-full max-w-md mx-auto flex flex-col items-center text-center space-y-6">
+<!-- Glowing Mail Icon Container -->
+<div class="relative flex items-center justify-center">
+<div class="absolute inset-0 bg-blue-100/60 rounded-3xl blur-xl transform scale-125"></div>
+<div class="relative w-20 h-20 rounded-2xl bg-white border border-blue-100 shadow-lg shadow-blue-500/5 flex items-center justify-center">
+<svg class="w-10 h-10 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path>
+</svg>
+<span class="absolute -top-1 -right-1 flex h-4 w-4">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-60"></span>
+<span class="relative inline-flex rounded-full h-4 w-4 bg-brand-500 border-2 border-white"></span>
+</span>
+</div>
+</div>
+<!-- Headline & Instructions -->
+<div class="space-y-2.5">
+<h1 class="text-3xl font-bold tracking-tight text-slate-900">
+            Verify your email
+          </h1>
+<p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-sm mx-auto">
+            We've sent a confirmation link to <span class="font-semibold text-slate-900">you@organisation.com</span>. Click the link to activate your account and start setting up your organization.
+          </p>
+</div>
+<!-- Action Area -->
+<div class="w-full flex flex-col items-center space-y-4 pt-2">
+<!-- Resend Email Button with Countdown Preview -->
+<button class="w-full sm:w-auto min-w-[200px] px-6 py-2.5 bg-white border border-slate-300 text-slate-800 font-medium text-sm rounded-lg hover:bg-slate-50 hover:border-slate-400 active:bg-slate-100 transition shadow-sm inline-flex items-center justify-center gap-2" id="resendBtn" type="button">
+<svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="">Resend email</span>
+</button>
+<!-- Edit Address Link -->
+<div class="text-sm">
+<a class="font-medium text-[#3279c4] hover:text-brand-700 underline-offset-4 hover:underline transition-colors" href="#">
+              Wrong email? Edit
+            </a>
+</div>
+</div>
+<!-- Limited Access Badge / Advisory Notice -->
+<div class="pt-6 w-full">
+<div class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-full bg-slate-50 border border-slate-200/80 text-xs text-slate-500">
+<svg class="w-3.5 h-3.5 text-slate-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" fill-rule="evenodd"></path>
+</svg>
+<span class="">Your account has limited access until it's verified.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT PANEL: Showcase & Trust Panel (Midnight Navy) -->
+<section class="w-full lg:w-1/2 relative flex flex-col justify-between p-8 sm:p-12 lg:p-16 overflow-hidden bg-navy-900 text-white" data-purpose="brand-showcase-panel"><div class="absolute inset-0 z-0"><img src="https://lh3.googleusercontent.com/aida/AEtjO1UReNo7dKEkb4xTZXIJKR87YhcJdBQ--Q2Ztehf21UfR4u0f1MVfCMIBHuFqQySghFbDRt7svBU1CxjZ9o2Mb116LleNiGOvzF0gMxVuA4nVXUIWHsy3svm3AHZ5SBj14M8azyYAi_eACL5XhSKvqW3ean-jQoxDP6QtXk-QJ9Lg3e4slHrstDdySa6zCgHR3rOi_NY_3H5Lz_41M_E7fsU7D9-PzuHzZy8q-jLS1G9xrdIfWE7v-flBaM" alt="Luminous Cyber Defense Visual" class="w-full h-full object-cover object-center"><div class="absolute inset-0 bg-navy-950/40 backdrop-blur-xs"></div><div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-900/30 to-transparent"></div></div><div class="max-w-xl mx-auto lg:mx-0 z-10 w-full relative"><div class="mb-10"><div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/40 text-blue-200 text-xs font-medium mb-4 backdrop-blur-sm"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Live Defense Network</div><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4">Scenario-Based Cyber Defense &amp; Community</h2><p class="text-blue-100 text-base sm:text-lg leading-relaxed font-light">Join thousands of learners, defense students, and everyday citizens building hands-on cybersecurity readiness and sharing threat intelligence across India.</p></div><div class="space-y-4 w-full" data-purpose="features-list"><article class="p-5 rounded-xl bg-slate-900/50 border border-white/20 backdrop-blur-md hover:border-white/40 transition-all group shadow-lg"><div class="flex items-start gap-4"><div class="p-2.5 rounded-lg bg-blue-600/30 text-white border border-blue-400/30 mt-0.5 group-hover:scale-105 transition-transform"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div class="space-y-1"><h3 class="font-semibold text-white text-base">Interactive Learning &amp; Quizzes</h3><p class="text-blue-100/90 text-sm leading-normal">Scenario-based modules with zero video fluff. Master practical scam spotting and technical defense while earning XP.</p></div></div></article><article class="p-5 rounded-xl bg-slate-900/50 border border-white/20 backdrop-blur-md hover:border-white/40 transition-all group shadow-lg"><div class="flex items-start gap-4"><div class="p-2.5 rounded-lg bg-blue-600/30 text-white border border-blue-400/30 mt-0.5 group-hover:scale-105 transition-transform"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div class="space-y-1"><h3 class="font-semibold text-white text-base">Peer-Driven Community Forum</h3><p class="text-blue-100/90 text-sm leading-normal">Ask real-time questions, discuss emerging CVEs, and participate in peer-moderated threat warnings.</p></div></div></article><article class="p-5 rounded-xl bg-slate-900/50 border border-white/20 backdrop-blur-md hover:border-white/40 transition-all group shadow-lg"><div class="flex items-start gap-4"><div class="p-2.5 rounded-lg bg-blue-600/30 text-white border border-blue-400/30 mt-0.5 group-hover:scale-105 transition-transform"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div class="space-y-1"><h3 class="font-semibold text-white text-base">Scam Watch &amp; Collective Telemetry</h3><p class="text-blue-100/90 text-sm leading-normal">Stay ahead with verified community reports on SMS phishing, UPI frauds, and cyber alerts.</p></div></div></article></div></div><div class="mt-10 pt-6 border-t border-white/20 flex items-center text-xs text-blue-100 z-10 relative"><svg class="w-4 h-4 text-emerald-400 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg><span class="">Gamified Cyber Training · Scenario Labs &amp; Peer Forum</span></div></section>
+</main>
+<!-- END: MainContentArea -->
+<!-- BEGIN: SiteFooter -->
+<footer class="w-full border-t border-slate-200 bg-white py-4 px-6 text-center text-xs text-slate-500" data-purpose="global-footer">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
+<span class="">© Shakthi Sena</span>
+<div class="flex items-center space-x-6">
+<a class="hover:text-slate-900 transition-colors" href="#">Privacy</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Terms</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Support</a>
+</div>
+</div>
+</footer>
+<!-- END: SiteFooter -->
+<!-- Interactive Feedback Script for Resend Button -->
+<script data-purpose="interaction-handlers">
+    document.addEventListener('DOMContentLoaded', () => {
+      const resendBtn = document.getElementById('resendBtn');
+      let countdown = 0;
+      let intervalId = null;
+
+      if (resendBtn) {
+        resendBtn.addEventListener('click', () => {
+          if (countdown > 0) return;
+          
+          countdown = 45;
+          resendBtn.disabled = true;
+          resendBtn.classList.add('opacity-70', 'cursor-not-allowed');
+          
+          const updateLabel = () => {
+            if (countdown > 0) {
+              resendBtn.innerHTML = `
+                <svg class="w-4 h-4 animate-spin text-slate-500" fill="none" viewBox="0 0 24 24">
+                  <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                  <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+                </svg>
+                <span>Resend in ${countdown}s</span>
+              `;
+              countdown--;
+            } else {
+              clearInterval(intervalId);
+              resendBtn.disabled = false;
+              resendBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+              resendBtn.innerHTML = `
+                <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                </svg>
+                <span>Resend email</span>
+              `;
+            }
+          };
+
+          updateLabel();
+          intervalId = setInterval(updateLabel, 1000);
+        });
+      }
+    });
+  </script>
+
+
+
+
+
+
+</body></html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Shakthi Sena — Sign Up (Step 2: Join Organization)</title>
+<!-- Tailwind CSS v3 with Forms Plugin -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef6fc',
+              100: '#e0edf8',
+              200: '#c5def3',
+              500: '#3279c4',
+              600: '#2762a3',
+              700: '#1e4d82',
+            },
+            midnight: {
+              900: '#071526',
+              950: '#030c17'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Plus Jakarta Sans', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['JetBrains Mono', 'Menlo', 'Consolas', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Custom Styling -->
+<style data-purpose="custom-typography-and-effects">
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .stepper-line {
+      height: 1px;
+      background-color: #e2e8f0;
+      flex-grow: 1;
+      margin-top: 14px;
+    }
+  </style>
+<!-- END: Custom Styling -->
+</head>
+<body class="bg-white text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+<!-- BEGIN: Top Navigation Header -->
+<header class="w-full border-b border-slate-100 bg-white z-20" data-purpose="site-header">
+<div class="max-w-[1540px] mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
+<!-- Minimal Text Logo & Hindi Pill (strictly NO emblem logo) -->
+<div class="flex items-center space-x-2.5">
+<span class="text-xl font-bold tracking-tight text-slate-900">Shakthi Sena</span>
+
+</div>
+<!-- Return Link -->
+<div>
+<a class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors flex items-center gap-1.5" href="#">
+<span class="">←</span> Back to Home
+        </a>
+</div>
+</div>
+</header>
+<!-- END: Top Navigation Header -->
+<!-- BEGIN: Main Authentication & Showcase Layout -->
+<main class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-[calc(100vh-8rem)]">
+<!-- LEFT PANEL: Auth Stepper and Organization Input Form (7 Cols) -->
+<section class="lg:col-span-6 xl:col-span-7 px-6 sm:px-12 lg:px-16 xl:px-24 py-10 flex flex-col justify-center max-w-2xl mx-auto w-full" data-purpose="auth-form-container">
+<!-- Log In / Sign Up Segmented Control -->
+<div class="w-full max-w-xs mx-auto mb-9 p-1 bg-slate-100 rounded-xl flex items-center shadow-inner" data-purpose="auth-mode-switch">
+<a class="flex-1 text-center py-2 text-sm font-semibold text-slate-600 hover:text-slate-900 rounded-lg transition-all duration-150" href="#">
+          Log In
+        </a>
+<span class="flex-1 text-center py-2 text-sm font-semibold text-white bg-brand-500 rounded-lg shadow-sm">
+          Sign Up
+        </span>
+</div>
+<!-- 5-Step Stepper Progress Bar -->
+<div class="w-full mb-10" data-purpose="signup-stepper">
+<div class="flex items-start justify-between relative text-center">
+<!-- Step 1: Account type (Completed) -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold shadow-sm ring-4 ring-emerald-50 mb-2">
+<svg class="w-3.5 h-3.5 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<span class="text-[11px] font-medium text-slate-600 tracking-tight">Account type</span>
+</div>
+<div class="stepper-line"></div>
+<!-- Step 2: Join organization (Active) -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-7 h-7 rounded-full bg-brand-500 text-white flex items-center justify-center text-xs font-bold ring-4 ring-brand-50 shadow-sm mb-2">
+              2
+            </div>
+<span class="text-[11px] font-bold text-slate-900 tracking-tight">Join organization</span>
+</div>
+<div class="stepper-line"></div>
+<!-- Step 3: Sign-up method (Inactive) -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-7 h-7 rounded-full border border-slate-300 text-slate-400 bg-white flex items-center justify-center text-xs font-medium mb-2">
+              3
+            </div>
+<span class="text-[11px] font-medium text-slate-400 tracking-tight">Sign-up method</span>
+</div>
+<div class="stepper-line"></div>
+<!-- Step 4: About you (Inactive) -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-7 h-7 rounded-full border border-slate-300 text-slate-400 bg-white flex items-center justify-center text-xs font-medium mb-2">
+              4
+            </div>
+<span class="text-[11px] font-medium text-slate-400 tracking-tight">About you</span>
+</div>
+<div class="stepper-line"></div>
+<!-- Step 5: Review (Inactive) -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-7 h-7 rounded-full border border-slate-300 text-slate-400 bg-white flex items-center justify-center text-xs font-medium mb-2">
+              5
+            </div>
+<span class="text-[11px] font-medium text-slate-400 tracking-tight">Review</span>
+</div>
+</div>
+</div>
+<!-- Form Heading -->
+<div class="mb-7" data-purpose="section-header">
+<h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 mb-2">Join your organization</h1>
+<p class="text-sm sm:text-base text-slate-500">Enter the invite code your organization's admin or instructor sent you.</p>
+</div>
+<!-- Interactive Form Container -->
+<form class="space-y-5" data-purpose="invite-code-form" onsubmit="event.preventDefault();">
+<!-- Invite Code Field -->
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-2" for="invite-code">
+            Invite Code
+          </label>
+<div class="relative rounded-lg shadow-sm">
+<input class="block w-full rounded-lg border-slate-300 px-4 py-3 font-mono text-sm tracking-widest text-slate-900 uppercase font-semibold placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20" id="invite-code" name="invite-code" placeholder="XXXX-XXXX-XXXX" type="text" value="SHKT-2026-COBALT">
+<div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+<span class="inline-flex items-center text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded text-xs font-semibold">
+                Valid Code
+              </span>
+</div>
+</div>
+</div>
+<!-- Verified Organization Resolution Box -->
+<div class="p-4 rounded-xl bg-brand-50/60 border border-brand-100 flex items-start gap-3.5 transition-all" data-purpose="org-verification-card">
+<div class="mt-0.5 flex-shrink-0 text-brand-500">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 1.944A11.954 11.954 0 012.166 5C2.056 5.649 2 6.319 2 7c0 5.225 3.34 9.67 8 11.317C14.66 16.67 18 12.225 18 7c0-.682-.057-1.35-.166-2.001A11.954 11.954 0 0110 1.944zm3.707 6.763a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<div class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            Code resolved to <strong class="font-bold text-slate-900">Cobalt Ridge Security</strong>. This organization has verified email domains on file, so your email in the next step must end in one of them.
+          </div>
+</div>
+<!-- Action Button Row -->
+<div class="pt-4 flex items-center gap-3" data-purpose="form-actions">
+<button class="w-1/2 py-3 px-4 border border-slate-300 text-slate-700 font-semibold text-sm rounded-lg hover:bg-slate-50 hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-slate-300 transition-all duration-150" type="button">
+            Back
+          </button>
+<button class="w-1/2 py-3 px-4 bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm rounded-lg shadow-sm hover:shadow focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 transition-all duration-150" type="submit">
+            Continue
+          </button>
+</div>
+</form>
+<!-- Already have account prompt -->
+<div class="mt-8 text-center text-xs text-slate-500">
+        Already have an account? <a class="font-semibold text-brand-500 hover:text-brand-600" href="#">Log in</a>
+</div>
+</section>
+<!-- RIGHT PANEL: Dark Navy Showcase Visual Panel (5 Cols) -->
+<section class="lg:col-span-6 xl:col-span-5 bg-midnight-900 text-white px-8 lg:px-12 py-12 flex flex-col justify-between relative" data-purpose="brand-showcase-panel" style="background-color: rgb(10, 15, 29);"><div class="absolute inset-0 z-0 overflow-hidden pointer-events-none"><img src="https://lh3.googleusercontent.com/aida/AEtjO1UReNo7dKEkb4xTZXIJKR87YhcJdBQ--Q2Ztehf21UfR4u0f1MVfCMIBHuFqQySghFbDRt7svBU1CxjZ9o2Mb116LleNiGOvzF0gMxVuA4nVXUIWHsy3svm3AHZ5SBj14M8azyYAi_eACL5XhSKvqW3ean-jQoxDP6QtXk-QJ9Lg3e4slHrstDdySa6zCgHR3rOi_NY_3H5Lz_41M_E7fsU7D9-PzuHzZy8q-jLS1G9xrdIfWE7v-flBaM" alt="Vibrant 3D Glass Artwork" class="w-full h-full object-cover object-center"><div class="absolute inset-0 bg-gradient-to-b from-midnight-900/40 via-midnight-900/30 to-midnight-900/60 backdrop-blur-[1px]"></div></div><div class="relative z-10 max-w-md mx-auto my-auto w-full space-y-8"><div class="space-y-3"><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">Collaborative Defense Workspaces</h2><p class="text-slate-300 text-sm sm:text-base leading-relaxed">Connect your squad, enterprise team, or classroom to coordinate training and track collective cyber readiness.</p></div><div class="space-y-4" data-purpose="feature-highlights"><div class="p-4 rounded-xl bg-slate-800/80 border border-brand-500/80 shadow-lg shadow-brand-500/10 backdrop-blur-sm flex items-start gap-3.5 transition-all"><div class="p-2 bg-brand-500/20 text-brand-200 rounded-lg mt-0.5"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div><div class="flex items-center gap-2 mb-1"><h3 class="text-sm font-semibold text-white">Instant Domain Verification</h3><span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-brand-500/30 text-brand-200">Verified</span></div><p class="text-xs text-slate-300 leading-relaxed">Seamlessly bind into your organization’s private defense hub via single invite code and verified domain matching.</p></div></div><div class="p-4 rounded-xl bg-slate-800/60 border border-slate-700/60 backdrop-blur-sm flex items-start gap-3.5 transition-all"><div class="p-2 bg-slate-700/40 text-slate-300 rounded-lg mt-0.5"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div><h3 class="text-sm font-semibold text-white mb-1">Team Benchmarking &amp; Roster Analytics</h3><p class="text-xs text-slate-300 leading-relaxed">Compare department training completion, track active learner streaks, and monitor collective XP on the team leaderboard.</p></div></div><div class="p-4 rounded-xl bg-slate-800/60 border border-slate-700/60 backdrop-blur-sm flex items-start gap-3.5 transition-all"><div class="p-2 bg-slate-700/40 text-slate-300 rounded-lg mt-0.5"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div><h3 class="text-sm font-semibold text-white mb-1">Incident Drills &amp; Group CTFs</h3><p class="text-xs text-slate-300 leading-relaxed">Participate in team-wide simulated phishing drills and cooperative Capture-The-Flag security challenges.</p></div></div></div><div class="pt-2 flex items-center gap-2 text-xs text-slate-400"><svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path></svg><span class="">Enterprise &amp; Institutional Readiness · Team Leaderboards</span></div></div></section>
+</main>
+<!-- END: Main Authentication & Showcase Layout -->
+<!-- BEGIN: Minimal Footer -->
+<footer class="w-full border-t border-slate-200 bg-white py-4 px-6" data-purpose="site-footer">
+<div class="max-w-[1540px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+<div class="flex items-center space-x-1">
+<span class="">© Shakthi Sena</span>
+</div>
+<div class="flex items-center space-x-6">
+<a class="hover:text-slate-800 transition-colors" href="#">Privacy</a>
+<a class="hover:text-slate-800 transition-colors" href="#">Terms</a>
+<a class="hover:text-slate-800 transition-colors" href="#">Support</a>
+</div>
+</div>
+</footer>
+<!-- END: Minimal Footer -->
+
+
+
+
+
+
+
+
+
+
+</body></html>
